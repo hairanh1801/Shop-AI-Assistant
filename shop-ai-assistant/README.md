@@ -42,7 +42,7 @@ Khách ──chat──▶ Streamlit UI ──▶ agent.py (Gemini + function ca
 
 ```bash
 pip install -r requirements.txt
-cp .env.example .env        # dán GEMINI_API_KEY vào .env
+cp .env.example .env       
 streamlit run app.py
 ```
 
