@@ -1,0 +1,25 @@
+ma_sp,ten,danh_muc,gia,mau,sizes,chat_lieu,mo_ta
+AT01,Áo thun basic cổ tròn,ao_thun,159000,Trắng|Đen|Xám|Be,S|M|L|XL,Cotton 100%,"Áo thun form regular dày dặn, thấm hút tốt, mặc hằng ngày"
+AT02,Áo thun oversize in chữ,ao_thun,229000,Trắng|Đen,M|L|XL,Cotton 100%,"Form rộng thoải mái, hình in lụa bền màu, phong cách streetwear"
+AT03,Áo polo cá sấu,ao_thun,279000,Trắng|Xanh navy|Đen,S|M|L|XL|XXL,Cotton cá sấu,"Lịch sự, thích hợp đi làm và đi chơi"
+AS01,Áo sơ mi oxford dài tay,ao_so_mi,349000,Trắng|Xanh nhạt,S|M|L|XL,Oxford cotton,"Sơ mi công sở, ít nhăn, dễ ủi"
+AS02,Áo sơ mi linen ngắn tay,ao_so_mi,389000,Be|Trắng|Xanh rêu,M|L|XL,Linen pha,"Mát, nhẹ, hợp đi biển và mùa hè"
+AS03,Áo sơ mi flannel caro,ao_so_mi,399000,Đỏ caro|Xanh caro,S|M|L|XL,Flannel,"Dày vừa, mặc như áo khoác nhẹ"
+AK01,Áo khoác gió 2 lớp,ao_khoac,459000,Đen|Xanh navy|Xám,M|L|XL|XXL,Polyester chống nước,"Chống nước nhẹ, có mũ, hợp đi xe máy"
+AK02,Áo khoác jean wash,ao_khoac,529000,Xanh nhạt|Xanh đậm,S|M|L|XL,Denim,"Jean wash cổ điển, form chuẩn"
+AK03,Áo hoodie nỉ bông,ao_khoac,389000,Đen|Xám|Be|Nâu,M|L|XL,Nỉ bông,"Ấm, mềm, có túi kangaroo"
+AK04,Áo cardigan len mỏng,ao_khoac,329000,Be|Đen|Xanh rêu,S|M|L,Len acrylic,"Mỏng nhẹ, hợp phòng máy lạnh"
+AK05,Áo blazer nam nữ form rộng,ao_khoac,699000,Đen|Be,S|M|L|XL,Polyester pha,"Khoác ngoài lịch sự, đi làm hoặc sự kiện"
+QJ01,Quần jean slimfit,quan,429000,Xanh đậm|Đen,28|29|30|31|32|34,Denim co giãn,"Ôm vừa, co giãn 4 chiều"
+QJ02,Quần jean ống rộng,quan,459000,Xanh nhạt|Xanh đậm,28|29|30|31|32,Denim,"Ống suông rộng, trend Hàn Quốc"
+QK01,Quần kaki chinos,quan,379000,Be|Đen|Xanh navy|Xám,28|29|30|31|32|34,Kaki cotton,"Công sở, dễ phối đồ"
+QS01,Quần short kaki,quan,249000,Be|Đen|Xanh rêu,28|29|30|31|32,Kaki,"Short trên gối, hợp mùa hè"
+QT01,Quần jogger thể thao,quan,299000,Đen|Xám,M|L|XL,Thun poly,"Bo gấu, co giãn, tập gym hoặc mặc nhà"
+VD01,Váy liền hoa nhí,vay,399000,Hồng|Xanh,S|M|L,Voan,"Váy dáng xòe dịu dàng, có lớp lót"
+VD02,Chân váy chữ A,vay,289000,Đen|Be|Nâu,S|M|L,Tuyết mưa,"Dáng chữ A che khuyết điểm, công sở"
+VD03,Đầm suông công sở,vay,459000,Đen|Xanh navy|Đỏ đô,S|M|L|XL,Lụa cát,"Thanh lịch, không nhăn"
+GI01,Giày sneaker trắng,giay,599000,Trắng,38|39|40|41|42|43,Da tổng hợp,"Đế cao su êm, dễ phối đồ"
+GI02,Dép quai ngang,giay,159000,Đen|Trắng,38|39|40|41|42,EVA,"Nhẹ, chống trơn"
+PK01,Mũ lưỡi trai thêu chữ,phu_kien,149000,Đen|Be|Trắng,Free,Kaki,Có khóa điều chỉnh vòng đầu
+PK02,Túi tote canvas,phu_kien,179000,Be|Đen,Free,Canvas,Đựng vừa laptop 14 inch
+PK03,Thắt lưng da,phu_kien,259000,Đen|Nâu,Free,Da bò,Mặt khóa kim loại không gỉ

@@ -1,0 +1,12 @@
+[theme]
+base = "light"
+primaryColor = "#B5542D"
+backgroundColor = "#FBF7F2"
+secondaryBackgroundColor = "#F3EADF"
+textColor = "#2E2621"
+borderColor = "#EADFD2"
+baseRadius = "medium"
+chartCategoricalColors = ["#B5542D", "#5B6B3A", "#3B5D7A", "#D9A441", "#6B4A33", "#8A7C70"]
+
+[client]
+toolbarMode = "minimal"
